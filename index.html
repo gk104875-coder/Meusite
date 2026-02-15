@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para Sarah 💖</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #ffe4ec, #ffd6f6, #f3d1ff);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .container {
+      background: white;
+      width: 90%;
+      max-width: 900px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      padding: 30px;
+      text-align: center;
+      animation: fadeIn 1.2s ease-in-out;
+    }
+    h1 { color: #e91e63; }
+    p { color: #555; line-height: 1.6; }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      margin-bottom: 25px;
+    }
+    .gallery img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    }
+    .message-box {
+      background: #fff0f6;
+      padding: 20px;
+      border-radius: 15px;
+      margin-bottom: 25px;
+    }
+    .btn {
+      background: #e91e63;
+      color: white;
+      border: none;
+      padding: 15px 25px;
+      border-radius: 30px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    footer { font-size: 13px; color: #999; margin-top: 15px; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Feliz Dia do Amor, Sarah 💖</h1>
+    <p>
+      Esse pequeno espaço foi feito só pra você. Cada foto aqui carrega um pedaço
+      da sua luz e do quanto você é especial. Que você nunca esqueça o quanto é importante.
+    </p>
+
+    <div class="gallery">
+      <img src="sarah1.jpg" alt="Sarah foto 1">
+      <img src="sarah2.jpg" alt="Sarah foto 2">
+      <img src="sarah3.jpg" alt="Sarah foto 3">
+    </div>
+
+    <div class="message-box">
+      <h2>O que eu admiro em você ✨</h2>
+      <p>
+        Seu sorriso que ilumina tudo ao redor, sua força nos dias difíceis,
+        e esse jeito único que transforma momentos simples em memórias gigantes.
+      </p>
+    </div>
+
+    <button class="btn" onclick="mostrarMensagem()">Clique aqui ❤️</button>
+
+    <p id="mensagemExtra" style="display:none; margin-top:15px; color:#e91e63; font-weight:bold;">
+      Você é minha escolha todos os dias.
+    </p>
+
+    <div style="margin-top:20px;">
+      <h3>🎶 Nossa música</h3>
+      <iframe width="100%" height="315"
+        src="https://www.youtube.com/embed/lm50i_r-pd8?autoplay=1&mute=1"
+        title="Delacruz - Vícios de Amor"
+        frameborder="0"
+        allow="autoplay; encrypted-media"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <footer>
+      Feito especialmente para Sarah.
+    </footer>
+  </div>
+
+  <script>
+    function mostrarMensagem() {
+      document.getElementById('mensagemExtra').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
